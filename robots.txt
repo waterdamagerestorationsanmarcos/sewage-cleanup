@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://waterdamagerestorationsanmarcos.github.io/sewage-cleanup/sitemap.xml
